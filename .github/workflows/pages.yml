@@ -1,0 +1,55 @@
+name: Deploy Sileo repo to GitHub Pages
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/configure-pages@v5
+      - name: Prepare the Sileo archive
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          version=$(sed -n 's/^Version: //p' site/Packages)
+          package=$(sed -n 's/^Filename: .\/debs\///p' site/Packages)
+          hash=$(sed -n 's/^SHA256: //p' site/Packages)
+          mkdir -p site/debs
+          gh release download "v$version" --pattern "$package" --dir site/debs
+          printf '%s  %s\n' "$hash" "site/debs/$package" | sha256sum -c -
+          test "$(dpkg-deb -f "site/debs/$package" Version)" = "$version"
+          test "$(stat -c %s "site/debs/$package")" = "$(sed -n 's/^Size: //p' site/Packages)"
+          bzip2 -k site/Packages
+          xz -k site/Packages
+          gzip -kn site/Packages
+          (
+            cd site
+            printf '%s\n' "Origin: j3fl's Repo" "Label: j3fl's Repo" "Suite: stable" "Codename: ios" "Architectures: iphoneos-arm64" "Components: main" "Description: Rootless iOS packages"
+            printf 'Date: %s\n' "$(LC_ALL=C date -Ru)"
+            printf 'MD5Sum:\n'
+            for index in Packages Packages.bz2 Packages.xz Packages.gz; do
+              printf ' %s %s %s\n' "$(md5sum "$index" | cut -d' ' -f1)" "$(stat -c %s "$index")" "$index"
+            done
+            printf 'SHA256:\n'
+            for index in Packages Packages.bz2 Packages.xz Packages.gz; do
+              printf ' %s %s %s\n' "$(sha256sum "$index" | cut -d' ' -f1)" "$(stat -c %s "$index")" "$index"
+            done
+          ) > site/Release
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: site
+      - uses: actions/deploy-pages@v4
+        id: deploy
