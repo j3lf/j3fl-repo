@@ -1,14 +1,14 @@
 Package: local.dinoserver
 Name: Jurassic Park Builder Server
-Version: 1.2.19-4
+Version: 1.2.19-6
 Architecture: iphoneos-arm64
 Author: j3fl
 Maintainer: j3fl
 Section: Utilities
-Depends: firmware (>= 15.0), python3, ellekit, preferenceloader
+Depends: firmware (>= 15.0), python3, ellekit
 Description: Dino server ported to ios
 Icon: https://j3lf.github.io/j3fl-repo/package-icon.png
-Filename: ./debs/JurassicParkBuilderServer_1.2.19-4_iphoneos-arm64.deb
-Size: 295055428
-MD5sum: 70f24d9246e71c9e72ed5a6cddb1e35a
-SHA256: 52a124a94ee771036e7d31bf5f2a99342a1baab1a7187b047b700b54537cd8d7
+Filename: ./debs/JurassicParkBuilderServer_1.2.19-6_iphoneos-arm64.deb
+Size: 295171274
+MD5sum: ef6849071cbf106279f9516650449754
+SHA256: 8abc3c18f6483272758901994eabafc6067ba3aa20243402351aba3b9ccc7a28
