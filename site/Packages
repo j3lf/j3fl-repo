@@ -7,7 +7,7 @@ Maintainer: j3fl
 Section: Utilities
 Depends: firmware (>= 15.0), python3, ellekit, preferenceloader
 Description: Dino server ported to ios
-Icon: https://j3fl.github.io/j3fl-repo/package-icon.png
+Icon: https://j3lf.github.io/j3fl-repo/package-icon.png
 Filename: ./debs/JurassicParkBuilderServer_1.2.19-2_iphoneos-arm64.deb
 Size: 295038912
 MD5sum: 2c48b526777bb6ae4ea808fdbac8880a
