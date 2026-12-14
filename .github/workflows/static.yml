@@ -22,14 +22,29 @@ jobs:
       - name: Prepare the Sileo archive
         run: |
           set -euo pipefail
-          version=$(sed -n 's/^Version: //p' site/Packages)
-          package=$(sed -n 's/^Filename: .\/debs\///p' site/Packages)
-          hash=$(sed -n 's/^SHA256: //p' site/Packages)
           mkdir -p site/debs
-          cat package-parts/part-*.bin > "site/debs/$package"
-          printf '%s  %s\n' "$hash" "site/debs/$package" | sha256sum -c -
-          test "$(dpkg-deb -f "site/debs/$package" Version)" = "$version"
-          test "$(stat -c %s "site/debs/$package")" = "$(sed -n 's/^Size: //p' site/Packages)"
+          python3 - <<'PY'
+          from pathlib import Path
+          from email.parser import Parser
+          import hashlib, shutil, subprocess
+
+          for entry in Path('site/Packages').read_text().strip().split('\n\n'):
+              fields = Parser().parsestr(entry)
+              package = fields['Package']
+              dest = Path('site') / fields['Filename']
+              assert dest.parent == Path('site/debs')
+              if package == 'local.dinoserver':
+                  with dest.open('wb') as output:
+                      for part in sorted(Path('package-parts').glob('part-*.bin')):
+                          with part.open('rb') as source:
+                              shutil.copyfileobj(source, output)
+              assert dest.stat().st_size == int(fields['Size'])
+              with dest.open('rb') as source:
+                  assert hashlib.file_digest(source, 'sha256').hexdigest() == fields['SHA256']
+              for key in ('Package', 'Version', 'Architecture'):
+                  value = subprocess.check_output(['dpkg-deb', '-f', dest, key], text=True)
+                  assert value.strip() == fields[key]
+          PY
           bzip2 -k site/Packages
           xz -k site/Packages
           gzip -kn site/Packages
