@@ -14,14 +14,15 @@ MD5sum: f2dc6bd8efb7ae741fc23de2a6162261
 SHA256: d4e7dadf7bc91847d39bae4dd6bf73dbe4dbaf41f73506dbcbcc6df097a5514e
 
 Package: local.terrariamods
-Name: Terraria Mods
-Version: 0.2.0
+Name: Terraria Mod Loader
+Version: 0.3.0
 Architecture: iphoneos-arm64
 Maintainer: j3fl
 Section: Tweaks
 Depends: firmware (>= 15.0), ellekit
-Description: Toggle the stick overlay from Mods on the Terraria 4.6.1 title screen or with a three-finger tap.
-Filename: ./debs/TerrariaMods_0.2.0_iphoneos-arm64.deb
-Size: 7438
-MD5sum: b7d43a190af95d06a6b1b2e142609d48
-SHA256: c46241a7fdc307faeb0d62daf268ad334c0ba95a8278522c7950567032f569e6
+Description: Loads mods for Terraria 4.6.1
+ Toggle the OG stick overlay from Mods on the main menu.
+Filename: ./debs/TerrariaModLoader_0.3.0_iphoneos-arm64.deb
+Size: 7680
+MD5sum: 4458f9ff5dbb357b094c0aba7660e6ae
+SHA256: ec502986c10ff400d5d5ebeb3e77f629d9aca3b3a839103c6614fc16794fb2cf
