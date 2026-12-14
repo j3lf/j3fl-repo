@@ -15,14 +15,14 @@ SHA256: d4e7dadf7bc91847d39bae4dd6bf73dbe4dbaf41f73506dbcbcc6df097a5514e
 
 Package: local.terrariamods
 Name: Terraria Mod Loader
-Version: 0.4.2
+Version: 0.5.0
 Architecture: iphoneos-arm64
 Maintainer: j3fl
 Section: Tweaks
 Depends: firmware (>= 15.0), ellekit
 Description: Loads mods for Terraria 4.6.1
- Blue thumb circles, a more sensitive movement stick and a ten-slot hotbar.
-Filename: ./debs/TerrariaModLoader_0.4.2_iphoneos-arm64.deb
-Size: 13572
-MD5sum: eea103d50c65a4abc97749897c85b63d
-SHA256: 4d932330539f5f03bca70f9569e3b90e26a8d3c29a260d96a504344f98345d15
+ Toggle Classic controls and a Life Crystal recipe (10 Stone Blocks at a Work Bench) from Mods.
+Filename: ./debs/TerrariaModLoader_0.5.0_iphoneos-arm64.deb
+Size: 16050
+MD5sum: 0607f36c9adb64a4ea092e0e79dcd977
+SHA256: 3f7e35bd6093fa5980c7e68be9857f17d70dacaae009df85bf88451b16b8d461
