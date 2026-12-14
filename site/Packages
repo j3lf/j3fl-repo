@@ -15,14 +15,14 @@ SHA256: d4e7dadf7bc91847d39bae4dd6bf73dbe4dbaf41f73506dbcbcc6df097a5514e
 
 Package: local.terrariamods
 Name: Terraria Mod Loader
-Version: 0.4.1
+Version: 0.4.2
 Architecture: iphoneos-arm64
 Maintainer: j3fl
 Section: Tweaks
 Depends: firmware (>= 15.0), ellekit
 Description: Loads mods for Terraria 4.6.1
- Classic controls with two touch joysticks and a ten-slot hotbar.
-Filename: ./debs/TerrariaModLoader_0.4.1_iphoneos-arm64.deb
-Size: 12982
-MD5sum: 2a87c1b0eff2ec7bf611d270a8ea3fc5
-SHA256: a1fc0cca86d490e38920c67d17d0c4207dd9a0b6636f8a266782ead33d4c2c14
+ Blue thumb circles, a more sensitive movement stick and a ten-slot hotbar.
+Filename: ./debs/TerrariaModLoader_0.4.2_iphoneos-arm64.deb
+Size: 13572
+MD5sum: eea103d50c65a4abc97749897c85b63d
+SHA256: 4d932330539f5f03bca70f9569e3b90e26a8d3c29a260d96a504344f98345d15
