@@ -26,3 +26,16 @@ Filename: ./debs/TerrariaModLoader_0.6.0_iphoneos-arm64.deb
 Size: 18018
 MD5sum: b64507e3b51371c5f79f87b7462b4362
 SHA256: 9e58b8d3eaf319032d5c6e686fb242a4b018cfd03f1504a2b914a8966cb74215
+
+Package: com.j3fl.crystal12
+Name: tModLoader1.2
+Version: 0.1.1
+Architecture: iphoneos-arm64
+Maintainer: j3fl
+Depends: firmware (>= 15.0), ellekit
+Section: Tweaks
+Description: Craft 1 Life Crystal from 10 Stone Blocks at a Work Bench in Terraria12 v7.
+Filename: ./debs/tModLoader1.2_0.1.1_iphoneos-arm64.deb
+Size: 2532
+MD5sum: 1fc1ad0d312e74e4b19b991f8e571149
+SHA256: 3670012ca860378d4847d20f9b49803e41d3521951220dbf79d1526722cd748a
