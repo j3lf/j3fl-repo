@@ -29,7 +29,7 @@ SHA256: 9e58b8d3eaf319032d5c6e686fb242a4b018cfd03f1504a2b914a8966cb74215
 
 Package: com.j3fl.tmodloader
 Name: tModLoader1.2
-Version: 0.5.1
+Version: 0.5.2
 Architecture: iphoneos-arm64
 Maintainer: j3fl
 Depends: firmware (>= 15.0), ellekit
@@ -37,8 +37,8 @@ Conflicts: com.j3fl.crystal12
 Replaces: com.j3fl.crystal12
 Provides: com.j3fl.crystal12
 Section: Tweaks
-Description: Terraria12 v9 test build. Lunar Update includes Celestial Pillars with 50-kill shields, two defender types per pillar, matching fragment drops, Lunatic Cultist, Lunatic Cultist Skull (10000), custom 2x1 Ancient Manipulator workbench (10001) and Heart Crystal recipe under one switch.
-Filename: ./debs/tModLoader1.2_0.5.1_iphoneos-arm64.deb
-Size: 279972
-MD5sum: 1c9be03bc4d7f73730a0e195355011f8
-SHA256: 0dc0ef41b0558d591658651487c4031a65afe9beb0d3a07ba38bd81f74d76fdf
+Description: Terraria12 v9 test build. Lunar Update includes persistent Celestial Pillars with 50-kill shields, two defender types per pillar, matching fragment drops, Lunatic Cultist, Lunatic Cultist Skull (10000), custom 2x1 Ancient Manipulator workbench (10001) and Heart Crystal recipe under one switch.
+Filename: ./debs/tModLoader1.2_0.5.2_iphoneos-arm64.deb
+Size: 282488
+MD5sum: af15602ae3240fea4ca68ed29f93dce1
+SHA256: 12affef30c0459987f480a0310e2db0d8d2387ac0f889b40152972fe1c4676ba
