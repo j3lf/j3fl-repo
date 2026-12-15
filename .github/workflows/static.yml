@@ -20,6 +20,28 @@ jobs:
     steps:
       - uses: actions/checkout@v6
       - uses: actions/configure-pages@v5
+      - name: Test tModLoader 1.2 clean unpack and upgrade
+        run: |
+          set -eu
+          pkg=$(awk '/^Package: /{ok=($2=="com.j3fl.crystal12")} ok && /^Filename: /{print "site/" $2}' site/Packages)
+          for mode in clean upgrade; do
+            root=$(mktemp -d)
+            db="$root/var/lib/dpkg"
+            mkdir -p "$db"/{updates,info,parts,triggers} "$root/procursus/Library/MobileSubstrate" "$root/procursus/usr/lib/TweakInject"
+            touch "$db/status" "$db/available"
+            ln -s ../procursus "$root/var/jb"
+            ln -s ../../usr/lib/TweakInject "$root/procursus/Library/MobileSubstrate/DynamicLibraries"
+            unpack() {
+              dpkg --root="$root" --force-not-root --force-architecture --unpack "$1"
+            }
+            if [ "$mode" = upgrade ]; then
+              unpack site/debs/tModLoader1.2_0.2.3_iphoneos-arm64.deb
+            fi
+            unpack "$pkg"
+            test "$(dpkg-query --admindir="$db" -W -f='${Version}' com.j3fl.crystal12)" = "$(dpkg-deb -f "$pkg" Version)"
+            for file in "$root"/procursus/{usr/lib/TweakInject/Crystal12.{plist,dylib},Library/Terraria12/{Cultist,Illusion,Sigil}.png}; do
+              test -s "$file"
+            done
       - name: Prepare the Sileo archive
         run: |
           set -euo pipefail
