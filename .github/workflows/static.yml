@@ -5,6 +5,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
+  actions: read
   pages: write
   id-token: write
 concurrency:
@@ -62,7 +63,27 @@ jobs:
             done
           ) > site/Release
       - uses: actions/upload-pages-artifact@v4
+        id: upload
         with:
           path: site
-      - uses: actions/deploy-pages@v4
+      - name: Wait for the Pages upload to appear
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          UPLOAD_ID: ${{ steps.upload.outputs.artifact_id }}
+        run: |
+          set -eu
+          test -n "$UPLOAD_ID"
+          for attempt in {1..24}; do
+            if gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts?per_page=100" \
+              --jq '.artifacts[] | select(.name == "github-pages" and .expired == false) | .id' \
+              | grep -Fxq "$UPLOAD_ID"; then
+              echo "Pages upload $UPLOAD_ID is available."
+              exit 0
+            fi
+            sleep 5
+          done
+          echo "::error::Pages upload $UPLOAD_ID was not visible after 24 checks."
+          exit 1
+      - uses: actions/deploy-pages@v5
         id: deploy
