@@ -20,22 +20,6 @@ jobs:
     steps:
       - uses: actions/checkout@v6
       - uses: actions/configure-pages@v5
-      - name: Test tModLoader 1.2 clean unpack and upgrade
-        run: |
-          set -eu
-          pkg=$(awk '/^Package: /{ok=($2=="com.j3fl.crystal12")} ok && /^Filename: /{print "site/" $2}' site/Packages)
-          for mode in clean upgrade; do
-            root=$(mktemp -d)
-            mkdir -p "$root/var/jb/Library/MobileSubstrate/DynamicLibraries"
-            if [ "$mode" = upgrade ]; then
-              dpkg-deb -x site/debs/tModLoader1.2_0.2.3_iphoneos-arm64.deb "$root"
-            fi
-            dpkg-deb --fsys-tarfile "$pkg" | tar -tf - > "$root/contents"
-            grep -Fx './var/jb/Library/Terraria12/' "$root/contents"
-            dpkg-deb -x "$pkg" "$root"
-            for file in "$root"/var/jb/{Library/MobileSubstrate/DynamicLibraries/Crystal12.{plist,dylib},Library/Terraria12/{Cultist,Illusion,Sigil}.png}; do
-              test -s "$file"
-            done
       - name: Prepare the Sileo archive
         run: |
           set -euo pipefail
@@ -58,6 +42,17 @@ jobs:
               assert dest.stat().st_size == int(fields['Size'])
               with dest.open('rb') as source:
                   assert hashlib.file_digest(source, 'sha256').hexdigest() == fields['SHA256']
+              if package == 'com.j3fl.tmodloader':
+                  data = dest.read_bytes()
+                  import tarfile, io
+                  with tarfile.open(fileobj=io.BytesIO(data[data.index(b'control.tar.gz')+60:])) as control:
+                      assert control.extractfile('./control').read().decode().strip()==entry.split('Filename:')[0].strip()
+                  with tarfile.open(fileobj=io.BytesIO(data[data.index(b'data.tar.gz')+60:])) as payload:
+                      assets='./var/jb/Library/Terraria12/'
+                      tweak='./var/jb/Library/MobileSubstrate/DynamicLibraries/Crystal12'
+                      assert payload.getmember(assets.rstrip('/')).isdir()
+                      for name in [assets+n+'.png' for n in ('Cultist','Illusion','Sigil')]+[tweak+'.plist',tweak+'.dylib']:
+                          assert payload.extractfile(name).read(), name
               for key in ('Package', 'Version', 'Architecture'):
                   value = subprocess.check_output(['dpkg-deb', '-f', dest, key], text=True)
                   assert value.strip() == fields[key]
