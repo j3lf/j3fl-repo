@@ -29,7 +29,7 @@ SHA256: 9e58b8d3eaf319032d5c6e686fb242a4b018cfd03f1504a2b914a8966cb74215
 
 Package: com.j3fl.tmodloader
 Name: tModLoader1.2
-Version: 0.3.6
+Version: 0.3.7
 Architecture: iphoneos-arm64
 Maintainer: j3fl
 Depends: firmware (>= 15.0), ellekit
@@ -38,7 +38,7 @@ Replaces: com.j3fl.crystal12
 Provides: com.j3fl.crystal12
 Section: Tweaks
 Description: Terraria12 v9 test build. Lunar Update includes the Lunatic Cultist prototype, Lunatic Cultist Skull (10000), Ancient Manipulator drop (10001) and Heart Crystal recipe under one switch.
-Filename: ./debs/tModLoader1.2_0.3.6_iphoneos-arm64.deb
-Size: 50466
-MD5sum: 9921b49791d506f00d13f05a5c0a5e91
-SHA256: 352475c1263ec5be3b032d44b905ae85071649ee15eb4af3b290c55ab9adf736
+Filename: ./debs/tModLoader1.2_0.3.7_iphoneos-arm64.deb
+Size: 51248
+MD5sum: 1cf29cbacd385c2a669976b5c4a8e520
+SHA256: e0c7df313dcee138210fb4ec37063d8ccae9cc9dc3d8b1971e591c082ef89dbd
