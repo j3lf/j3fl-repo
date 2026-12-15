@@ -29,13 +29,13 @@ SHA256: 9e58b8d3eaf319032d5c6e686fb242a4b018cfd03f1504a2b914a8966cb74215
 
 Package: com.j3fl.crystal12
 Name: tModLoader1.2
-Version: 0.2.1
+Version: 0.2.2
 Architecture: iphoneos-arm64
 Maintainer: j3fl
 Depends: firmware (>= 15.0), ellekit
 Section: Tweaks
 Description: Toggle the Heart Crystal recipe from the Terraria12 v7 main menu. Craft 1 Life Crystal from 10 Stone Blocks at a Work Bench.
-Filename: ./debs/tModLoader1.2_0.2.1_iphoneos-arm64.deb
-Size: 8360
-MD5sum: e9550e3d53f5bec344a5b08710d85806
-SHA256: 326b6d9475b59ec8891b7c4fa9e27eb82477447ba5846cac2b18bcd505b9ec6c
+Filename: ./debs/tModLoader1.2_0.2.2_iphoneos-arm64.deb
+Size: 8760
+MD5sum: dcd830de3cc4793df0bbe509dd038fdd
+SHA256: a5c71506ca2ae2f7ad5cb2fd6476c803f6416da98b7ae244fb50eea391160855
