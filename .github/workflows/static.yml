@@ -12,11 +12,10 @@ concurrency:
   group: github-pages
   cancel-in-progress: false
 jobs:
-  deploy:
+  build:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+    outputs:
+      artifact_id: ${{ steps.upload.outputs.artifact_id }}
     steps:
       - uses: actions/checkout@v6
       - uses: actions/configure-pages@v5
@@ -77,11 +76,19 @@ jobs:
         id: upload
         with:
           path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.publish.outputs.page_url || steps.retry.outputs.page_url }}
+    steps:
       - name: Wait for the Pages upload to appear
         shell: bash
         env:
           GH_TOKEN: ${{ github.token }}
-          UPLOAD_ID: ${{ steps.upload.outputs.artifact_id }}
+          UPLOAD_ID: ${{ needs.build.outputs.artifact_id }}
         run: |
           set -eu
           test -n "$UPLOAD_ID"
@@ -96,5 +103,14 @@ jobs:
           done
           echo "::error::Pages upload $UPLOAD_ID was not visible after 24 checks."
           exit 1
-      - uses: actions/deploy-pages@v5
-        id: deploy
+      - name: Publish Pages
+        id: publish
+        uses: actions/deploy-pages@v5
+        continue-on-error: true
+      - name: Wait before retrying the same upload
+        if: steps.publish.outcome == 'failure'
+        run: sleep 30
+      - name: Retry Pages publication
+        if: steps.publish.outcome == 'failure'
+        id: retry
+        uses: actions/deploy-pages@v5
