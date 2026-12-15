@@ -1,2 +1,3 @@
-site/debs/
+site/debs/*
 *.deb
+!site/debs/tModLoader1.2_*_iphoneos-arm64.deb
