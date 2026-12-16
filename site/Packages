@@ -29,7 +29,7 @@ SHA256: 9e58b8d3eaf319032d5c6e686fb242a4b018cfd03f1504a2b914a8966cb74215
 
 Package: com.j3fl.tmodloader
 Name: tModLoader1.2
-Version: 0.5.8
+Version: 0.6.0
 Architecture: iphoneos-arm64
 Maintainer: j3fl
 Depends: firmware (>= 15.0), ellekit
@@ -37,8 +37,8 @@ Conflicts: com.j3fl.crystal12
 Replaces: com.j3fl.crystal12
 Provides: com.j3fl.crystal12
 Section: Tweaks
-Description: Terraria12 v9 test build. Pillar skies, Cultist eclipse, event music, Solar sounds and native announcements. Lunar Update includes custom Solar, Vortex, Nebula and Stardust attacks and eight prototype weapons crafted from 18 matching fragments at the Ancient Manipulator, persistent Celestial Pillars with 50-kill shields, two defender types per pillar, matching fragment drops, Lunatic Cultist, Lunatic Cultist Skull (10000), custom 2x1 Ancient Manipulator workbench (10001) and Heart Crystal recipe under one switch.
-Filename: ./debs/tModLoader1.2_0.5.8_iphoneos-arm64.deb
-Size: 3913948
-MD5sum: 60286b5d55393b5a311f8b9ebb706ae8
-SHA256: 0cd8244530cba13902e17ab7ba62c36fc7db5cfceae596a99056b83ae703b1a5
+Description: Terraria12 v9 test build. Multiplayer Test for local Wi-Fi (host-led Lunar encounter sync test). Terrain-masked pillar skies, native Cultist music, Solar sounds and native announcements. Lunar Update includes custom Solar, Vortex, Nebula and Stardust attacks and eight prototype weapons crafted from 18 matching fragments at the Ancient Manipulator, persistent Celestial Pillars with 50-kill shields, two defender types per pillar, matching fragment drops, Lunatic Cultist, Lunatic Cultist Skull (10000), custom 2x1 Ancient Manipulator workbench (10001) and Heart Crystal recipe under one switch.
+Filename: ./debs/tModLoader1.2_0.6.0_iphoneos-arm64.deb
+Size: 3922554
+MD5sum: caa23a647b9f0c24d5b0fec0b4f7e088
+SHA256: 5edf22ae4d8f6b55f697bbfe9cf2afd0c028b85d8a99b6adbf446033e9c6063d
