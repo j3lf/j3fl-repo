@@ -29,7 +29,7 @@ SHA256: 9e58b8d3eaf319032d5c6e686fb242a4b018cfd03f1504a2b914a8966cb74215
 
 Package: com.j3fl.tmodloader
 Name: tModLoader1.2
-Version: 0.5.6
+Version: 0.5.7
 Architecture: iphoneos-arm64
 Maintainer: j3fl
 Depends: firmware (>= 15.0), ellekit
@@ -37,8 +37,8 @@ Conflicts: com.j3fl.crystal12
 Replaces: com.j3fl.crystal12
 Provides: com.j3fl.crystal12
 Section: Tweaks
-Description: Terraria12 v9 test build. Solar Eruption explosions have a one-second cooldown per enemy. Lunar Update includes custom Solar, Vortex, Nebula and Stardust attacks and eight prototype weapons crafted from 18 matching fragments at the Ancient Manipulator, persistent Celestial Pillars with 50-kill shields, two defender types per pillar, matching fragment drops, Lunatic Cultist, Lunatic Cultist Skull (10000), custom 2x1 Ancient Manipulator workbench (10001) and Heart Crystal recipe under one switch.
-Filename: ./debs/tModLoader1.2_0.5.6_iphoneos-arm64.deb
-Size: 332888
-MD5sum: be005412242e2a6791f3d81afcc3c869
-SHA256: 5a162dc4f9f849b053b771dfbda1f3bd7b42cf7fcbb175bedb180c5c10ff8e48
+Description: Terraria12 v9 test build. Isolated combat overlay and v9 depth buffer cleanup. Lunar Update includes custom Solar, Vortex, Nebula and Stardust attacks and eight prototype weapons crafted from 18 matching fragments at the Ancient Manipulator, persistent Celestial Pillars with 50-kill shields, two defender types per pillar, matching fragment drops, Lunatic Cultist, Lunatic Cultist Skull (10000), custom 2x1 Ancient Manipulator workbench (10001) and Heart Crystal recipe under one switch.
+Filename: ./debs/tModLoader1.2_0.5.7_iphoneos-arm64.deb
+Size: 334292
+MD5sum: 49d6cfb644cfc54433ce77cd33c6381c
+SHA256: 5f3ed377ced0d66caf4338206a56be01dc890881725c5eb7687676ea12b5e3d7
