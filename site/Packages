@@ -29,7 +29,7 @@ SHA256: 9e58b8d3eaf319032d5c6e686fb242a4b018cfd03f1504a2b914a8966cb74215
 
 Package: com.j3fl.tmodloader
 Name: tModLoader1.2
-Version: 0.7.0
+Version: 0.7.1
 Architecture: iphoneos-arm64
 Maintainer: j3fl
 Depends: firmware (>= 15.0), ellekit
@@ -37,8 +37,8 @@ Conflicts: com.j3fl.crystal12
 Replaces: com.j3fl.crystal12
 Provides: com.j3fl.crystal12
 Section: Tweaks
-Description: Terraria12 v9 framework update. Stable automatic IDs, external item PNGs and 16-bit multiplayer slots. Use matching versions on both phones. experimental Online Multiplayer for two direct IPv4 peers using private codes and Cloudflare STUN. Searchable Mods browser with filters and bulk controls. Multiplayer Test for local Wi-Fi (host-led Lunar encounter sync test). Terrain-masked pillar skies, native Cultist music, Solar sounds and native announcements. Lunar Update includes Moon Lord and the Celestial Sigil, custom Solar, Vortex, Nebula and Stardust attacks and eight prototype weapons crafted from 18 matching fragments at the Ancient Manipulator, persistent Celestial Pillars with 50-kill shields, two defender types per pillar, matching fragment drops, Lunatic Cultist, Lunatic Cultist Skull (10000), custom 2x1 Ancient Manipulator workbench (10001) and Heart Crystal recipe under one switch.
-Filename: ./debs/tModLoader1.2_0.7.0_iphoneos-arm64.deb
-Size: 4057008
-MD5sum: 69cd4ddcf9a98fc096d85c03445b12a8
-SHA256: a105bc66fb5048e3c346ab6df446d13addb2842f44da0de689280d00f5d14fc3
+Description: Terraria12 v9 framework update. Independent item textures, mod pack API v1 and 16-bit multiplayer slots. Use matching versions on both phones. experimental Online Multiplayer for two direct IPv4 peers using private codes and Cloudflare STUN. Searchable Mods browser with filters and bulk controls. Multiplayer Test for local Wi-Fi (host-led Lunar encounter sync test). Terrain-masked pillar skies, native Cultist music, Solar sounds and native announcements. Lunar Update includes Moon Lord and the Celestial Sigil, custom Solar, Vortex, Nebula and Stardust attacks and eight prototype weapons crafted from 18 matching fragments at the Ancient Manipulator, persistent Celestial Pillars with 50-kill shields, two defender types per pillar, matching fragment drops, Lunatic Cultist, Lunatic Cultist Skull (10000), custom 2x1 Ancient Manipulator workbench (10001) and Heart Crystal recipe under one switch.
+Filename: ./debs/tModLoader1.2_0.7.1_iphoneos-arm64.deb
+Size: 4067744
+MD5sum: f7607126d1384c8ccb26f2951271e4a6
+SHA256: dbd5d0c65837cb32b1637a4638a072711625e039d36f25a61666287818890c52
