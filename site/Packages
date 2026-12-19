@@ -29,7 +29,7 @@ SHA256: 9e58b8d3eaf319032d5c6e686fb242a4b018cfd03f1504a2b914a8966cb74215
 
 Package: com.j3fl.tmodloader
 Name: tModLoader1.2
-Version: 0.8.24
+Version: 0.8.25
 Architecture: iphoneos-arm64
 Maintainer: j3fl
 Depends: firmware (>= 15.0), ellekit
@@ -37,8 +37,8 @@ Conflicts: com.j3fl.crystal12
 Replaces: com.j3fl.crystal12
 Provides: com.j3fl.crystal12
 Section: Tweaks
-Description: Moon Lord music routing and PCM playback for host and guests. Moon Lord retargets surviving players in multiplayer when the host dies. Experimental Large worlds with iterative decoration and wall generation. Test on a new save. Terraria12 v9 framework update. Moon Lord anatomy, native names, sky and music. Cheat Sheet item search and inventory additions. Mob-style Cultist display and native texture uploads, pillar-only skies, inventory visibility and texture fixes, native Cultist combat and revised spells, embedded textures, Manipulator recipe fix, mod API v10 with custom tile registration, animation, chunked saves without the 128-placement cap, nearby host tile sync,  wearable armor, Luminite, Moon Lord drops, custom buffs, debuffs and projectiles and custom NPCs and 16-bit multiplayer slots. Use matching versions on both phones. experimental Online Multiplayer for two direct IPv4 peers using private codes and Cloudflare STUN. Searchable Mods browser with filters and bulk controls. Local Multiplayer for Wi-Fi (host-led Lunar encounter sync). Multiplayer Cultist spells and native pillar sky pass and embedded pillar music, native Cultist music, Solar sounds and native announcements. Lunar Update includes Moon Lord and the Celestial Sigil, custom Solar, Vortex, Nebula and Stardust attacks and eight prototype weapons crafted from 18 matching fragments at the Ancient Manipulator, persistent Celestial Pillars with 50-kill shields, two defender types per pillar, matching fragment drops, Lunatic Cultist, Lunatic Cultist Skull (10000), custom 2x1 Ancient Manipulator workbench (10001) and Heart Crystal recipe under one switch.
-Filename: ./debs/tModLoader1.2_0.8.24_iphoneos-arm64.deb
-Size: 16575588
-MD5sum: 098f05b1cb69df825f79866064a89033
-SHA256: 1760bf6b664b6a9c5e20678d8686ec5eb550804a9b6818b25bb8d9eb50321dda
+Description: Large world generation bounds fix and iterative gem cave traversal. Moon Lord music routing and PCM playback for host and guests. Moon Lord retargets surviving players in multiplayer when the host dies. Experimental Large worlds with iterative decoration and wall generation. Test on a new save. Terraria12 v9 framework update. Moon Lord anatomy, native names, sky and music. Cheat Sheet item search and inventory additions. Mob-style Cultist display and native texture uploads, pillar-only skies, inventory visibility and texture fixes, native Cultist combat and revised spells, embedded textures, Manipulator recipe fix, mod API v10 with custom tile registration, animation, chunked saves without the 128-placement cap, nearby host tile sync,  wearable armor, Luminite, Moon Lord drops, custom buffs, debuffs and projectiles and custom NPCs and 16-bit multiplayer slots. Use matching versions on both phones. experimental Online Multiplayer for two direct IPv4 peers using private codes and Cloudflare STUN. Searchable Mods browser with filters and bulk controls. Local Multiplayer for Wi-Fi (host-led Lunar encounter sync). Multiplayer Cultist spells and native pillar sky pass and embedded pillar music, native Cultist music, Solar sounds and native announcements. Lunar Update includes Moon Lord and the Celestial Sigil, custom Solar, Vortex, Nebula and Stardust attacks and eight prototype weapons crafted from 18 matching fragments at the Ancient Manipulator, persistent Celestial Pillars with 50-kill shields, two defender types per pillar, matching fragment drops, Lunatic Cultist, Lunatic Cultist Skull (10000), custom 2x1 Ancient Manipulator workbench (10001) and Heart Crystal recipe under one switch.
+Filename: ./debs/tModLoader1.2_0.8.25_iphoneos-arm64.deb
+Size: 16576206
+MD5sum: 98dc0f00949134a7432e21173c462d39
+SHA256: 4a55cdeff9b334984d85f858c5cf5fe4bdd92845e29d9d6326f76dfc0a479553
