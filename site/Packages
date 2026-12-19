@@ -29,7 +29,7 @@ SHA256: 9e58b8d3eaf319032d5c6e686fb242a4b018cfd03f1504a2b914a8966cb74215
 
 Package: com.j3fl.tmodloader
 Name: tModLoader1.2
-Version: 0.8.11
+Version: 0.8.13
 Architecture: iphoneos-arm64
 Maintainer: j3fl
 Depends: firmware (>= 15.0), ellekit
@@ -37,8 +37,8 @@ Conflicts: com.j3fl.crystal12
 Replaces: com.j3fl.crystal12
 Provides: com.j3fl.crystal12
 Section: Tweaks
-Description: Terraria12 v9 framework update. Moon Lord anatomy, native names, sky and music. Cheat Sheet item search and inventory additions. Mob-style Cultist display and native texture uploads, pillar-only skies, inventory visibility and texture fixes, native Cultist combat and revised spells, embedded textures, Manipulator recipe fix, mod API v5 with wearable armor, Luminite, Moon Lord drops, custom buffs, debuffs and projectiles and optional Comet Test with custom NPCs and optional Wisp Test and 16-bit multiplayer slots. Use matching versions on both phones. experimental Online Multiplayer for two direct IPv4 peers using private codes and Cloudflare STUN. Searchable Mods browser with filters and bulk controls. Multiplayer Test for local Wi-Fi (host-led Lunar encounter sync test). Multiplayer Cultist spells and native pillar sky pass and embedded pillar music, native Cultist music, Solar sounds and native announcements. Lunar Update includes Moon Lord and the Celestial Sigil, custom Solar, Vortex, Nebula and Stardust attacks and eight prototype weapons crafted from 18 matching fragments at the Ancient Manipulator, persistent Celestial Pillars with 50-kill shields, two defender types per pillar, matching fragment drops, Lunatic Cultist, Lunatic Cultist Skull (10000), custom 2x1 Ancient Manipulator workbench (10001) and Heart Crystal recipe under one switch.
-Filename: ./debs/tModLoader1.2_0.8.11_iphoneos-arm64.deb
-Size: 7156198
-MD5sum: 4ad6565fcd45817d62c24cdea757f6e8
-SHA256: e114578eee08638b4201c85744154a1c025bc14cd0dfc866357ec05e18f9d645
+Description: Terraria12 v9 framework update. Moon Lord anatomy, native names, sky and music. Cheat Sheet item search and inventory additions. Mob-style Cultist display and native texture uploads, pillar-only skies, inventory visibility and texture fixes, native Cultist combat and revised spells, embedded textures, Manipulator recipe fix, mod API v6 with wearable armor, Luminite, Moon Lord drops, custom buffs, debuffs and projectiles and custom NPCs and 16-bit multiplayer slots. Use matching versions on both phones. experimental Online Multiplayer for two direct IPv4 peers using private codes and Cloudflare STUN. Searchable Mods browser with filters and bulk controls. Local Multiplayer for Wi-Fi (host-led Lunar encounter sync). Multiplayer Cultist spells and native pillar sky pass and embedded pillar music, native Cultist music, Solar sounds and native announcements. Lunar Update includes Moon Lord and the Celestial Sigil, custom Solar, Vortex, Nebula and Stardust attacks and eight prototype weapons crafted from 18 matching fragments at the Ancient Manipulator, persistent Celestial Pillars with 50-kill shields, two defender types per pillar, matching fragment drops, Lunatic Cultist, Lunatic Cultist Skull (10000), custom 2x1 Ancient Manipulator workbench (10001) and Heart Crystal recipe under one switch.
+Filename: ./debs/tModLoader1.2_0.8.13_iphoneos-arm64.deb
+Size: 8822444
+MD5sum: 4b96cc9c5a4f0bc0a0400c29745d9513
+SHA256: fbb57b6a1b9dc29b793527e066ac1a051e8366752dde27804d34a359bbf72680
