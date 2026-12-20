@@ -1,0 +1,40 @@
+{
+  "api": 1,
+  "mods": [
+    {
+      "id": "trailrunner",
+      "name": "Trail Runner",
+      "version": 1,
+      "stat": "movement",
+      "percent": 15
+    },
+    {
+      "id": "quick_hands",
+      "name": "Quick Hands",
+      "version": 1,
+      "stat": "melee speed",
+      "percent": 10
+    },
+    {
+      "id": "ranger",
+      "name": "Ranger Training",
+      "version": 1,
+      "stat": "ranged damage",
+      "percent": 10
+    },
+    {
+      "id": "spellcraft",
+      "name": "Spellcraft",
+      "version": 1,
+      "stat": "magic damage",
+      "percent": 10
+    },
+    {
+      "id": "swordsman",
+      "name": "Sword Training",
+      "version": 1,
+      "stat": "melee damage",
+      "percent": 10
+    }
+  ]
+}
