@@ -1,6 +1,6 @@
 Package: local.dinoserver
 Name: Jurassic Park Builder Server
-Version: 1.2.19-9
+Version: 1.2.19-11
 Architecture: iphoneos-arm64
 Author: j3fl
 Maintainer: j3fl
@@ -8,10 +8,10 @@ Section: Utilities
 Depends: firmware (>= 15.0), python3, ellekit
 Description: Dino server ported to ios
 Icon: https://j3lf.github.io/j3fl-repo/package-icon.png
-Filename: ./debs/JurassicParkBuilderServer_1.2.19-9_iphoneos-arm64.deb
-Size: 295180582
-MD5sum: f2dc6bd8efb7ae741fc23de2a6162261
-SHA256: d4e7dadf7bc91847d39bae4dd6bf73dbe4dbaf41f73506dbcbcc6df097a5514e
+Filename: ./debs/JurassicParkBuilderServer_1.2.19-11_iphoneos-arm64.deb
+Size: 295187872
+MD5sum: 45018aed6ab0b8ce270f749838323133
+SHA256: 3fa9f86d897a7340e6ff54ebc13f0cf265f6d019fdfedac48b79757e45e80946
 
 Package: local.terrariamods
 Name: Terraria Mod Loader
