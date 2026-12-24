@@ -1,3 +1,5 @@
 site/debs/*
 *.deb
 !site/debs/tModLoader1.2_*_iphoneos-arm64.deb
+
+!site/debs/ServerSocialAddon_*_iphoneos-arm64.deb

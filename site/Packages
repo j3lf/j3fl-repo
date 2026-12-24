@@ -1,6 +1,6 @@
 Package: local.dinoserver
 Name: Jurassic Park Builder Server
-Version: 1.2.19-11
+Version: 1.2.19-12
 Architecture: iphoneos-arm64
 Author: j3fl
 Maintainer: j3fl
@@ -8,10 +8,23 @@ Section: Utilities
 Depends: firmware (>= 15.0), python3, ellekit
 Description: Dino server ported to ios
 Icon: https://j3lf.github.io/j3fl-repo/package-icon.png
-Filename: ./debs/JurassicParkBuilderServer_1.2.19-11_iphoneos-arm64.deb
-Size: 295187872
-MD5sum: 45018aed6ab0b8ce270f749838323133
-SHA256: 3fa9f86d897a7340e6ff54ebc13f0cf265f6d019fdfedac48b79757e45e80946
+Filename: ./debs/JurassicParkBuilderServer_1.2.19-12_iphoneos-arm64.deb
+Size: 295188444
+MD5sum: cd4cccd3a7a761e60510be96daa89357
+SHA256: 57688703e3cff8551dd29cb52b1c5f15d8731bae0f6c95210a563a5ae7803550
+
+Package: local.dinoserver.social
+Name: Server Social Addon
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: j3fl
+Section: Addons
+Depends: local.dinoserver (>= 1.2.19-12)
+Description: Set a local player name and profile picture in the Jurassic Park Builder Server app.
+Filename: ./debs/ServerSocialAddon_1.0.0_iphoneos-arm64.deb
+Size: 12338
+MD5sum: 27fb42755fa62b09d9f585f77b388864
+SHA256: 72003e938e77e2e96a69eab7f5d7722a6b85e3fd735d034e27c3e7f1ce9f0e8e
 
 Package: local.terrariamods
 Name: Terraria Mod Loader
