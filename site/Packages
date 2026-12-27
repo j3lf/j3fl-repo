@@ -13,6 +13,21 @@ Size: 244411324
 MD5sum: ac21509d92309e5b571f5e4c72a1d380
 SHA256: fda27c32602efee9950f8d4570b40fd68c5642db645956263a03026e54fb81ae
 
+Package: local.parklogin
+Name: Park Login
+Description: Optional. Facebook button signs in to a local profile (name and icon)
+Maintainer: j3fl
+Author: j3fl
+Section: Tweaks
+Depends: mobilesubstrate, local.dinoserver (>= 1.2.19-21)
+Architecture: iphoneos-arm64
+Version: 1.0
+Installed-Size: 72
+Filename: ./debs/local.parklogin_1.0_iphoneos-arm64.deb
+Size: 3384
+MD5sum: a59d860b89426d98dd49de0c6df3ac2c
+SHA256: 530aa593bbca9a2fea7eec52b6fc9a7cac66ac75a51bb5fe42238c0fed3cca67
+
 Package: local.terrariamods
 Name: Terraria Mod Loader
 Version: 0.6.0
