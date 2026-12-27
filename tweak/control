@@ -1,0 +1,9 @@
+Package: local.parklogin
+Name: Park Login
+Version: 1.0
+Architecture: iphoneos-arm64
+Description: Optional. Facebook button signs in to a local profile (name and icon)
+Maintainer: j3fl
+Author: j3fl
+Section: Tweaks
+Depends: mobilesubstrate, local.dinoserver (>= 1.2.19-21)
