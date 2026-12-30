@@ -57,3 +57,20 @@ Filename: debs/tModLoader1.2_0.36.0_iphoneos-arm64.deb
 Size: 30722496
 MD5sum: 032d5ff4261520538d503b969e8afaa4
 SHA256: cad376c3d4744ea0cd5b89a79e9687ccce45d04cc71c2ca732c7f4e66aca1809
+
+Package: com.j3fl.dinoserver
+Name: Dinoserver
+Version: 1.20.11
+Architecture: iphoneos-arm64
+Author: j3fl
+Maintainer: j3fl
+Section: Utilities
+Depends: firmware (>= 15.0), python3, ellekit
+Conflicts: local.dinoserver
+Replaces: local.dinoserver
+Description: DinoServer 1.20.11 ported to iOS, with the same save manager.
+Icon: https://j3lf.github.io/j3fl-repo/package-icon.png
+Filename: ./debs/Dinoserver_1.20.11_iphoneos-arm64.deb
+Size: 289829446
+MD5sum: 66f26d335bd3200437c1e53167130e22
+SHA256: 25e20d5b266bdc13c604df3765b49c59b7ca9add6818e936f4b2b43605c8a1ac

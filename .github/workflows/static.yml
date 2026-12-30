@@ -33,9 +33,11 @@ jobs:
               package = fields['Package']
               dest = Path('site') / fields['Filename']
               assert dest.parent == Path('site/debs')
-              if package == 'local.dinoserver':
+              parts = {'local.dinoserver': Path('package-parts'),
+                       'com.j3fl.dinoserver': Path('package-parts/dinoserver')}.get(package)
+              if parts:
                   with dest.open('wb') as output:
-                      for part in sorted(Path('package-parts').glob('part-*.bin')):
+                      for part in sorted(parts.glob('part-*.bin')):
                           with part.open('rb') as source:
                               shutil.copyfileobj(source, output)
               assert dest.stat().st_size == int(fields['Size'])
