@@ -74,3 +74,18 @@ Filename: ./debs/Dinoserver_1.20.11_iphoneos-arm64.deb
 Size: 289829446
 MD5sum: 66f26d335bd3200437c1e53167130e22
 SHA256: 25e20d5b266bdc13c604df3765b49c59b7ca9add6818e936f4b2b43605c8a1ac
+
+Package: com.j3fl.tmljit
+Name: TMLJit
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Author: j3fl
+Maintainer: j3fl
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate | ellekit
+Description: Enables JIT for TMLPocket without StikDebug. Injects into com.ral.tmlpocketios and uses a root helper (tmljitd) to set CS_DEBUGGED.
+Icon: https://j3lf.github.io/j3fl-repo/package-icon.png
+Filename: ./debs/TMLJit_1.0.0_iphoneos-arm64.deb
+Size: 5988
+MD5sum: e493ea3b0340993d8fa6469b77ec815f
+SHA256: 9de211733683b751cb54c2664ae490fff7faba968321e2a5a8b985cad23b66a1

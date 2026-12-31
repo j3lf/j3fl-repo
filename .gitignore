@@ -2,3 +2,4 @@ site/debs/*
 *.deb
 !site/debs/tModLoader1.2_*_iphoneos-arm64.deb
 !site/debs/local.parklogin_*.deb
+!site/debs/TMLJit_*_iphoneos-arm64.deb
